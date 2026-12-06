@@ -39,15 +39,19 @@
 
         <p id="surprise"></p>
 
-        <!-- MUSIC PLAYER -->
-        <div class="music">
-            <button onclick="toggleMusic()" id="musicBtn">
-                🎵 Play Our Song ❤️
-            </button>
-
-            <audio id="loveSong" loop>
-                <source src="audio/modala-sala.mp3" type="audio/mpeg">
-            </audio>
+        <!-- MODALASALA SONG - INSIDE THE CARD -->
+        <div style="text-align:center; margin-top:20px;">
+          <h3>🎵 Modalasala - Our Song ❤️</h3>
+          <iframe id="songVideo" width="320" height="180"
+          src="https://www.youtube.com/embed/Prph4R1ieu4"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen>
+          </iframe>
+          <br><br>
+          <button onclick="playMySong()" style="padding:12px 20px; font-size:18px; border-radius:20px; background:#ff4d6d; color:white; border:none;">
+            ▶️ Play Our Song
+          </button>
         </div>
 
         <div class="footer">
@@ -57,16 +61,11 @@
     </div>
 
     <script src="script.js"></script>
+    <script>
+    function playMySong() {
+      document.getElementById("songVideo").src = "https://www.youtube.com/embed/Prph4R1ieu4?autoplay=1&loop=1&playlist=Prph4R1ieu4";
+    }
+    </script>
 
 </body>
 </html>
-<!-- MODALASALA SONG -->
-<div style="text-align:center; margin:20px;">
-  <h3>🎵 Modalasala - Our Song ❤️</h3>
-  <iframe width="320" height="180" 
-  src="https://www.youtube.com/embed/Prph4R1ieu4?autoplay=1&loop=1&playlist=Prph4R1ieu4" 
-  frameborder="0" 
-  allow="autoplay; encrypted-media" 
-  allowfullscreen>
-  </iframe>
-</div>
